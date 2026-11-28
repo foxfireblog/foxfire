@@ -28,20 +28,13 @@ export default function TheRocksThatBreathe() {
       subtitle="How limestone inhales the sky and exhales it back across geological time"
       category="Natural History"
       categoryColor="amber"
-      date="June 12, 2026"
+      date="November 28, 2026"
       imageSrc="/images/explorations/the-rocks-that-breathe.webp"
       imageAlt="The Rocks That Breathe illustration"
       readTime="11 min"
       wordCount={2527}
-      prevSlug="the-confession-that-never-happened"
-      prevTitle="The Confession That Never Happened"
-    nextSlug="the-toussaint-clause"
-    nextTitle="The Toussaint Clause"
-    nextSubtitle="How a freed slave's revolution was so successful that empires rewrote the rules of freedom"
-    nextCategory="Essay"
-    nextCategoryColor="amber"
-    nextImage="/images/explorations/the-toussaint-clause.webp"
-    nextReadTime="13 min"
+      prevSlug="the-island-that-punished-with-freedom"
+      prevTitle="The Island That Punished With Freedom"
     >
       <h2>The Graveyard You&apos;re Standing On</h2>
 

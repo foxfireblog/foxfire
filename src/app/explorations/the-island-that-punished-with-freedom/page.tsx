@@ -35,6 +35,13 @@ export default function TheIslandThatPunishedWithFreedom() {
       wordCount={2552}
       prevSlug="the-libraries-of-the-disappeared"
       prevTitle="The Libraries of the Disappeared"
+      nextSlug="the-rocks-that-breathe"
+      nextTitle="The Rocks That Breathe"
+      nextSubtitle="How limestone inhales the sky and exhales it back across geological time"
+      nextCategory="Natural History"
+      nextCategoryColor="amber"
+      nextImage="/images/explorations/the-rocks-that-breathe.webp"
+      nextReadTime="11 min"
     >
       <h2>The Ocean Hell Gets a Librarian</h2>
 

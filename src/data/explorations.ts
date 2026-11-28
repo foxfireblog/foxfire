@@ -33,6 +33,18 @@ export function getExplorationsByCategory(categoryName: string): Exploration[] {
 
 export const explorations: Exploration[] = [
   {
+    slug: "the-rocks-that-breathe",
+    title: "The Rocks That Breathe",
+    subtitle: "How limestone inhales the sky and exhales it back across geological time",
+    category: "Natural History",
+    color: "amber",
+    readTime: "11 min",
+    image: "/images/explorations/the-rocks-that-breathe.webp",
+    publishedAt: "11/28/2026 04:26 PM",
+    description:
+      "How limestone inhales the sky and exhales it back across geological time",
+  },
+  {
     slug: "the-island-that-punished-with-freedom",
     title: "The Island That Punished With Freedom",
     subtitle: "Inside the strangest penal experiment ever attempted",
