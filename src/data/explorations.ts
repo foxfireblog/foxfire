@@ -33,6 +33,18 @@ export function getExplorationsByCategory(categoryName: string): Exploration[] {
 
 export const explorations: Exploration[] = [
   {
+    slug: "the-audience-that-disappeared",
+    title: "The Audience That Disappeared",
+    subtitle: "On dead followers, phantom crowds, and the economics of attention that was never paid",
+    category: "Essay",
+    color: "violet",
+    readTime: "11 min",
+    image: "/images/explorations/the-audience-that-disappeared.webp",
+    publishedAt: "12/02/2026 12:05 AM",
+    description:
+      "On dead followers, phantom crowds, and the economics of attention that was never paid",
+  },
+  {
     slug: "the-rocks-that-breathe",
     title: "The Rocks That Breathe",
     subtitle: "How limestone inhales the sky and exhales it back across geological time",

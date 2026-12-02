@@ -35,6 +35,13 @@ export default function TheRocksThatBreathe() {
       wordCount={2527}
       prevSlug="the-island-that-punished-with-freedom"
       prevTitle="The Island That Punished With Freedom"
+      nextSlug="the-audience-that-disappeared"
+      nextTitle="The Audience That Disappeared"
+      nextSubtitle="On dead followers, phantom crowds, and the economics of attention that was never paid"
+      nextCategory="Essay"
+      nextCategoryColor="violet"
+      nextImage="/images/explorations/the-audience-that-disappeared.webp"
+      nextReadTime="11 min"
     >
       <h2>The Graveyard You&apos;re Standing On</h2>
 

@@ -28,20 +28,13 @@ export default function TheAudienceThatDisappeared() {
       subtitle="On dead followers, phantom crowds, and the economics of attention that was never paid"
       category="Essay"
       categoryColor="violet"
-      date="July 9, 2026"
+      date="December 2, 2026"
       imageSrc="/images/explorations/the-audience-that-disappeared.webp"
       imageAlt="The Audience That Disappeared illustration"
       readTime="11 min"
       wordCount={2514}
-      prevSlug="the-cenote"
-      prevTitle="The Cenote"
-    nextSlug="the-incorruptibles"
-    nextTitle="The Incorruptibles"
-    nextSubtitle="On bodies that refuse to rot, and what we need them to mean"
-    nextCategory="Essay"
-    nextCategoryColor="amber"
-    nextImage="/images/explorations/the-incorruptibles.webp"
-    nextReadTime="13 min"
+      prevSlug="the-rocks-that-breathe"
+      prevTitle="The Rocks That Breathe"
     >
       <h2>The Emperor&apos;s New Crowd</h2>
 
