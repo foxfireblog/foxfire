@@ -35,6 +35,13 @@ export default function TheAudienceThatDisappeared() {
       wordCount={2514}
       prevSlug="the-rocks-that-breathe"
       prevTitle="The Rocks That Breathe"
+      nextSlug="the-suicide-forest"
+      nextTitle="The Suicide Forest"
+      nextSubtitle="On Aokigahara, the grammar of despair, and the people who walk in to listen"
+      nextCategory="Essay"
+      nextCategoryColor="emerald"
+      nextImage="/images/explorations/the-suicide-forest.webp"
+      nextReadTime="14 min"
     >
       <h2>The Emperor&apos;s New Crowd</h2>
 

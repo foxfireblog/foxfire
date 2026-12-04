@@ -33,6 +33,18 @@ export function getExplorationsByCategory(categoryName: string): Exploration[] {
 
 export const explorations: Exploration[] = [
   {
+    slug: "the-suicide-forest",
+    title: "The Suicide Forest",
+    subtitle: "On Aokigahara, the grammar of despair, and the people who walk in to listen",
+    category: "Essay",
+    color: "emerald",
+    readTime: "14 min",
+    image: "/images/explorations/the-suicide-forest.webp",
+    publishedAt: "12/04/2026 02:17 AM",
+    description:
+      "On Aokigahara, the grammar of despair, and the people who walk in to listen",
+  },
+  {
     slug: "the-audience-that-disappeared",
     title: "The Audience That Disappeared",
     subtitle: "On dead followers, phantom crowds, and the economics of attention that was never paid",

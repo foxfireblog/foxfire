@@ -28,20 +28,13 @@ export default function TheSuicideForest() {
       subtitle="On Aokigahara, the grammar of despair, and the people who walk in to listen"
       category="Essay"
       categoryColor="emerald"
-      date="June 6, 2026"
+      date="December 4, 2026"
       imageSrc="/images/explorations/the-suicide-forest.webp"
       imageAlt="The Suicide Forest illustration"
       readTime="14 min"
       wordCount={3235}
-      prevSlug="the-zinc-republic"
-      prevTitle="The Zinc Republic"
-    nextSlug="the-varangian-guard"
-    nextTitle="The Varangian Guard"
-    nextSubtitle="How Viking warriors became the last line of defense for an empire they barely understood"
-    nextCategory="Essay"
-    nextCategoryColor="amber"
-    nextImage="/images/explorations/the-varangian-guard.webp"
-    nextReadTime="14 min"
+      prevSlug="the-audience-that-disappeared"
+      prevTitle="The Audience That Disappeared"
     >
       <h2>The Sound That Isn&apos;t There</h2>
 
