@@ -33,6 +33,18 @@ export function getExplorationsByCategory(categoryName: string): Exploration[] {
 
 export const explorations: Exploration[] = [
   {
+    slug: "the-geometry-of-hiding",
+    title: "The Geometry of Hiding",
+    subtitle: "On priest holes, false walls, and the architecture of survival",
+    category: "Essay",
+    color: "amber",
+    readTime: "14 min",
+    image: "/images/explorations/the-geometry-of-hiding.webp",
+    publishedAt: "12/05/2026 08:18 PM",
+    description:
+      "On priest holes, false walls, and the architecture of survival",
+  },
+  {
     slug: "the-suicide-forest",
     title: "The Suicide Forest",
     subtitle: "On Aokigahara, the grammar of despair, and the people who walk in to listen",

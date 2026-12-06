@@ -28,20 +28,13 @@ export default function TheGeometryOfHiding() {
       subtitle="On priest holes, false walls, and the architecture of survival"
       category="Essay"
       categoryColor="amber"
-      date="April 24, 2026"
+      date="December 5, 2026"
       imageSrc="/images/explorations/the-geometry-of-hiding.webp"
       imageAlt="The Geometry of Hiding illustration"
       readTime="14 min"
       wordCount={3229}
-      prevSlug="the-spiral-of-silence"
-      prevTitle="The Spiral of Silence"
-    nextSlug="the-ghost-dance"
-    nextTitle="The Ghost Dance"
-    nextSubtitle="A people danced to bring back the dead. America sent soldiers."
-    nextCategory="Essay"
-    nextCategoryColor="amber"
-    nextImage="/images/explorations/the-ghost-dance.webp"
-    nextReadTime="13 min"
+      prevSlug="the-suicide-forest"
+      prevTitle="The Suicide Forest"
     >
       <h2>The Thickness of a Wall</h2>
 

@@ -35,6 +35,13 @@ export default function TheSuicideForest() {
       wordCount={3235}
       prevSlug="the-audience-that-disappeared"
       prevTitle="The Audience That Disappeared"
+      nextSlug="the-geometry-of-hiding"
+      nextTitle="The Geometry of Hiding"
+      nextSubtitle="On priest holes, false walls, and the architecture of survival"
+      nextCategory="Essay"
+      nextCategoryColor="amber"
+      nextImage="/images/explorations/the-geometry-of-hiding.webp"
+      nextReadTime="14 min"
     >
       <h2>The Sound That Isn&apos;t There</h2>
 
