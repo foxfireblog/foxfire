@@ -28,20 +28,13 @@ export default function TheScienceOfCondolence() {
       subtitle="Everything we say to the grieving is wrong &mdash; and we have known this for a hundred years"
       category="Essay"
       categoryColor="rose"
-      date="June 24, 2026"
+      date="December 9, 2026"
       imageSrc="/images/explorations/the-science-of-condolence.webp"
       imageAlt="The Science of Condolence illustration"
       readTime="14 min"
       wordCount={3192}
-      prevSlug="the-laughing-death"
-      prevTitle="The Laughing Death"
-    nextSlug="the-parallax-hunters"
-    nextTitle="The Parallax Hunters"
-    nextSubtitle="How the obsessive measurement of starlight drove astronomers to the edge of the knowable universe &mdash; and sometimes over it"
-    nextCategory="Natural History"
-    nextCategoryColor="indigo"
-    nextImage="/images/explorations/the-parallax-hunters.webp"
-    nextReadTime="13 min"
+      prevSlug="the-geometry-of-hiding"
+      prevTitle="The Geometry of Hiding"
     >
       <h2>The Silence Before Speaking</h2>
 

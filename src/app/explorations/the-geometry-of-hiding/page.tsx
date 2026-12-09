@@ -35,6 +35,13 @@ export default function TheGeometryOfHiding() {
       wordCount={3229}
       prevSlug="the-suicide-forest"
       prevTitle="The Suicide Forest"
+      nextSlug="the-science-of-condolence"
+      nextTitle="The Science of Condolence"
+      nextSubtitle="Everything we say to the grieving is wrong &mdash; and we have known this for a hundred years"
+      nextCategory="Essay"
+      nextCategoryColor="rose"
+      nextImage="/images/explorations/the-science-of-condolence.webp"
+      nextReadTime="14 min"
     >
       <h2>The Thickness of a Wall</h2>
 

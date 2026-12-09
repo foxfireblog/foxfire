@@ -33,6 +33,18 @@ export function getExplorationsByCategory(categoryName: string): Exploration[] {
 
 export const explorations: Exploration[] = [
   {
+    slug: "the-science-of-condolence",
+    title: "The Science of Condolence",
+    subtitle: "Everything we say to the grieving is wrong — and we have known this for a hundred years",
+    category: "Essay",
+    color: "rose",
+    readTime: "14 min",
+    image: "/images/explorations/the-science-of-condolence.webp",
+    publishedAt: "12/09/2026 08:49 AM",
+    description:
+      "Everything we say to the grieving is wrong — and we have known this for a hundred years",
+  },
+  {
     slug: "the-geometry-of-hiding",
     title: "The Geometry of Hiding",
     subtitle: "On priest holes, false walls, and the architecture of survival",
