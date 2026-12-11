@@ -28,20 +28,13 @@ export default function TheBureaucracyOfAtrocity() {
       subtitle="How the filing cabinet became the most dangerous weapon of the twentieth century"
       category="Essay"
       categoryColor="red"
-      date="May 1, 2026"
+      date="December 11, 2026"
       imageSrc="/images/explorations/the-bureaucracy-of-atrocity.webp"
       imageAlt="The Bureaucracy of Atrocity illustration"
       readTime="14 min"
       wordCount={3183}
-      prevSlug="the-siege-of-leningrad"
-      prevTitle="The Siege of Leningrad: The Ring Closes (Part I of II)"
-    nextSlug="the-taste-that-does-not-exist"
-    nextTitle="The Taste That Does Not Exist"
-    nextSubtitle="Umami was discovered in 1908. It took the West nearly a century to believe it."
-    nextCategory="Essay"
-    nextCategoryColor="amber"
-    nextImage="/images/explorations/the-taste-that-does-not-exist.webp"
-    nextReadTime="11 min"
+      prevSlug="the-science-of-condolence"
+      prevTitle="The Science of Condolence"
     >
       <h2>The Ticket Was One-Way</h2>
 

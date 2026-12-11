@@ -35,6 +35,13 @@ export default function TheScienceOfCondolence() {
       wordCount={3192}
       prevSlug="the-geometry-of-hiding"
       prevTitle="The Geometry of Hiding"
+      nextSlug="the-bureaucracy-of-atrocity"
+      nextTitle="The Bureaucracy of Atrocity"
+      nextSubtitle="How the filing cabinet became the most dangerous weapon of the twentieth century"
+      nextCategory="Essay"
+      nextCategoryColor="red"
+      nextImage="/images/explorations/the-bureaucracy-of-atrocity.webp"
+      nextReadTime="14 min"
     >
       <h2>The Silence Before Speaking</h2>
 

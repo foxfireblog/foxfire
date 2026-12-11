@@ -33,6 +33,18 @@ export function getExplorationsByCategory(categoryName: string): Exploration[] {
 
 export const explorations: Exploration[] = [
   {
+    slug: "the-bureaucracy-of-atrocity",
+    title: "The Bureaucracy of Atrocity",
+    subtitle: "How the filing cabinet became the most dangerous weapon of the twentieth century",
+    category: "Essay",
+    color: "red",
+    readTime: "14 min",
+    image: "/images/explorations/the-bureaucracy-of-atrocity.webp",
+    publishedAt: "12/11/2026 06:50 AM",
+    description:
+      "How the filing cabinet became the most dangerous weapon of the twentieth century",
+  },
+  {
     slug: "the-science-of-condolence",
     title: "The Science of Condolence",
     subtitle: "Everything we say to the grieving is wrong — and we have known this for a hundred years",
