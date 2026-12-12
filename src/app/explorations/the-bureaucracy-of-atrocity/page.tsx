@@ -35,6 +35,13 @@ export default function TheBureaucracyOfAtrocity() {
       wordCount={3183}
       prevSlug="the-science-of-condolence"
       prevTitle="The Science of Condolence"
+      nextSlug="the-memory-encoded-in-muscle"
+      nextTitle="The Memory Encoded in Muscle"
+      nextSubtitle="How the body remembers what the mind forgets"
+      nextCategory="Essay"
+      nextCategoryColor="rose"
+      nextImage="/images/explorations/the-memory-encoded-in-muscle.webp"
+      nextReadTime="14 min"
     >
       <h2>The Ticket Was One-Way</h2>
 

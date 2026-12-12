@@ -33,6 +33,18 @@ export function getExplorationsByCategory(categoryName: string): Exploration[] {
 
 export const explorations: Exploration[] = [
   {
+    slug: "the-memory-encoded-in-muscle",
+    title: "The Memory Encoded in Muscle",
+    subtitle: "How the body remembers what the mind forgets",
+    category: "Essay",
+    color: "rose",
+    readTime: "14 min",
+    image: "/images/explorations/the-memory-encoded-in-muscle.webp",
+    publishedAt: "12/12/2026 06:27 PM",
+    description:
+      "How the body remembers what the mind forgets",
+  },
+  {
     slug: "the-bureaucracy-of-atrocity",
     title: "The Bureaucracy of Atrocity",
     subtitle: "How the filing cabinet became the most dangerous weapon of the twentieth century",
