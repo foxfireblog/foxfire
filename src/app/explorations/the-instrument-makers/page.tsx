@@ -28,20 +28,13 @@ export default function TheInstrumentMakers() {
       subtitle="Before you could measure the universe, someone had to build the tools &mdash; and they were often wrong, brilliant, and obsessed"
       category="Essay"
       categoryColor="amber"
-      date="July 2, 2026"
+      date="December 14, 2026"
       imageSrc="/images/explorations/the-instrument-makers.webp"
       imageAlt="The Instrument Makers illustration"
       readTime="13 min"
       wordCount={3061}
-      prevSlug="the-library-of-burned-books"
-      prevTitle="The Library of Burned Books"
-    nextSlug="the-libraries-of-the-disappeared"
-    nextTitle="The Libraries of the Disappeared"
-    nextSubtitle="When regimes vanished people, their books stayed behind"
-    nextCategory="Essay"
-    nextCategoryColor="violet"
-    nextImage="/images/explorations/the-libraries-of-the-disappeared.webp"
-    nextReadTime="12 min"
+      prevSlug="the-memory-encoded-in-muscle"
+      prevTitle="The Memory Encoded in Muscle"
     >
 
 

@@ -33,6 +33,18 @@ export function getExplorationsByCategory(categoryName: string): Exploration[] {
 
 export const explorations: Exploration[] = [
   {
+    slug: "the-instrument-makers",
+    title: "The Instrument Makers",
+    subtitle: "Before you could measure the universe, someone had to build the tools — and they were often wrong, brilliant, and obsessed",
+    category: "Essay",
+    color: "amber",
+    readTime: "13 min",
+    image: "/images/explorations/the-instrument-makers.webp",
+    publishedAt: "12/14/2026 01:50 AM",
+    description:
+      "Before you could measure the universe, someone had to build the tools — and they were often wrong, brilliant, and obsessed",
+  },
+  {
     slug: "the-memory-encoded-in-muscle",
     title: "The Memory Encoded in Muscle",
     subtitle: "How the body remembers what the mind forgets",

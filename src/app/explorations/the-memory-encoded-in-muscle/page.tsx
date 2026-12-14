@@ -35,6 +35,13 @@ export default function TheMemoryEncodedInMuscle() {
       wordCount={3130}
       prevSlug="the-bureaucracy-of-atrocity"
       prevTitle="The Bureaucracy of Atrocity"
+      nextSlug="the-instrument-makers"
+      nextTitle="The Instrument Makers"
+      nextSubtitle="Before you could measure the universe, someone had to build the tools &mdash; and they were often wrong, brilliant, and obsessed"
+      nextCategory="Essay"
+      nextCategoryColor="amber"
+      nextImage="/images/explorations/the-instrument-makers.webp"
+      nextReadTime="13 min"
     >
       <h2>The Man Who Learned What He Could Never Remember</h2>
 
