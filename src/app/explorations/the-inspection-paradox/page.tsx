@@ -28,20 +28,13 @@ export default function TheInspectionParadox() {
       subtitle="Why the bus is always late, the average class is always large, and you are always unlucky &mdash; except you're not"
       category="Essay"
       categoryColor="amber"
-      date="June 26, 2026"
+      date="December 16, 2026"
       imageSrc="/images/explorations/the-inspection-paradox.webp"
       imageAlt="The Inspection Paradox illustration"
       readTime="13 min"
       wordCount={3053}
-      prevSlug="the-body-that-kept-the-score"
-      prevTitle="The Body That Kept the Score"
-    nextSlug="the-cambrian-explosion"
-    nextTitle="The Cambrian Explosion"
-    nextSubtitle="When the world learned to see, everything went mad"
-    nextCategory="Natural History"
-    nextCategoryColor="teal"
-    nextImage="/images/explorations/the-cambrian-explosion.webp"
-    nextReadTime="14 min"
+      prevSlug="the-instrument-makers"
+      prevTitle="The Instrument Makers"
     >
       <h2>The 35-Minute Gap</h2>
 

@@ -35,6 +35,13 @@ export default function TheInstrumentMakers() {
       wordCount={3061}
       prevSlug="the-memory-encoded-in-muscle"
       prevTitle="The Memory Encoded in Muscle"
+      nextSlug="the-inspection-paradox"
+      nextTitle="The Inspection Paradox"
+      nextSubtitle="Why the bus is always late, the average class is always large, and you are always unlucky &mdash; except you're not"
+      nextCategory="Essay"
+      nextCategoryColor="amber"
+      nextImage="/images/explorations/the-inspection-paradox.webp"
+      nextReadTime="13 min"
     >
 
 

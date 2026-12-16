@@ -33,6 +33,18 @@ export function getExplorationsByCategory(categoryName: string): Exploration[] {
 
 export const explorations: Exploration[] = [
   {
+    slug: "the-inspection-paradox",
+    title: "The Inspection Paradox",
+    subtitle: "Why the bus is always late, the average class is always large, and you are always unlucky — except you're not",
+    category: "Essay",
+    color: "amber",
+    readTime: "13 min",
+    image: "/images/explorations/the-inspection-paradox.webp",
+    publishedAt: "12/16/2026 07:56 AM",
+    description:
+      "Why the bus is always late, the average class is always large, and you are always unlucky — except you're not",
+  },
+  {
     slug: "the-instrument-makers",
     title: "The Instrument Makers",
     subtitle: "Before you could measure the universe, someone had to build the tools — and they were often wrong, brilliant, and obsessed",
