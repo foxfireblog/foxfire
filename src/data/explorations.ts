@@ -33,6 +33,18 @@ export function getExplorationsByCategory(categoryName: string): Exploration[] {
 
 export const explorations: Exploration[] = [
   {
+    slug: "the-lost-rivers-of-london",
+    title: "The Lost Rivers of London",
+    subtitle: "The buried waterways still shaping a city that forgot them",
+    category: "Natural History",
+    color: "teal",
+    readTime: "13 min",
+    image: "/images/explorations/the-lost-rivers-of-london.webp",
+    publishedAt: "12/18/2026 02:26 AM",
+    description:
+      "The buried waterways still shaping a city that forgot them",
+  },
+  {
     slug: "the-inspection-paradox",
     title: "The Inspection Paradox",
     subtitle: "Why the bus is always late, the average class is always large, and you are always unlucky — except you're not",

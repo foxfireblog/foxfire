@@ -35,6 +35,13 @@ export default function TheInspectionParadox() {
       wordCount={3053}
       prevSlug="the-instrument-makers"
       prevTitle="The Instrument Makers"
+      nextSlug="the-lost-rivers-of-london"
+      nextTitle="The Lost Rivers of London"
+      nextSubtitle="The buried waterways still shaping a city that forgot them"
+      nextCategory="Natural History"
+      nextCategoryColor="teal"
+      nextImage="/images/explorations/the-lost-rivers-of-london.webp"
+      nextReadTime="13 min"
     >
       <h2>The 35-Minute Gap</h2>
 
