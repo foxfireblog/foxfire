@@ -28,20 +28,13 @@ export default function TheJudgmentOfSolomonProblem() {
       subtitle="When wisdom requires a cruelty only the wise can afford"
       category="Essay"
       categoryColor="amber"
-      date="May 11, 2026"
+      date="December 19, 2026"
       imageSrc="/images/explorations/the-judgment-of-solomon-problem.webp"
       imageAlt="The Judgment of Solomon Problem illustration"
       readTime="13 min"
       wordCount={3001}
-      prevSlug="the-numbers-that-kill"
-      prevTitle="The Numbers That Kill"
-    nextSlug="the-birthday-problem"
-    nextTitle="The Birthday Problem"
-    nextSubtitle="Why coincidence is more inevitable than you think, and why that terrifies us"
-    nextCategory="Essay"
-    nextCategoryColor="amber"
-    nextImage="/images/explorations/the-birthday-problem.webp"
-    nextReadTime="11 min"
+      prevSlug="the-lost-rivers-of-london"
+      prevTitle="The Lost Rivers of London"
     >
       <h2>The Sword That Reveals</h2>
 

@@ -33,6 +33,18 @@ export function getExplorationsByCategory(categoryName: string): Exploration[] {
 
 export const explorations: Exploration[] = [
   {
+    slug: "the-judgment-of-solomon-problem",
+    title: "The Judgment of Solomon Problem",
+    subtitle: "When wisdom requires a cruelty only the wise can afford",
+    category: "Essay",
+    color: "amber",
+    readTime: "13 min",
+    image: "/images/explorations/the-judgment-of-solomon-problem.webp",
+    publishedAt: "12/19/2026 05:38 PM",
+    description:
+      "When wisdom requires a cruelty only the wise can afford",
+  },
+  {
     slug: "the-lost-rivers-of-london",
     title: "The Lost Rivers of London",
     subtitle: "The buried waterways still shaping a city that forgot them",

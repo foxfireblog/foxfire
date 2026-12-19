@@ -35,6 +35,13 @@ export default function TheLostRiversOfLondon() {
       wordCount={3025}
       prevSlug="the-inspection-paradox"
       prevTitle="The Inspection Paradox"
+      nextSlug="the-judgment-of-solomon-problem"
+      nextTitle="The Judgment of Solomon Problem"
+      nextSubtitle="When wisdom requires a cruelty only the wise can afford"
+      nextCategory="Essay"
+      nextCategoryColor="amber"
+      nextImage="/images/explorations/the-judgment-of-solomon-problem.webp"
+      nextReadTime="13 min"
     >
       <h2>Beneath Your Feet, the Sound of Water</h2>
 
