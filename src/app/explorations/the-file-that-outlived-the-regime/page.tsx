@@ -28,20 +28,13 @@ export default function TheFileThatOutlivedTheRegime() {
       subtitle="What happens when a secret police archive survives its creators"
       category="Essay"
       categoryColor="amber"
-      date="May 13, 2026"
+      date="December 22, 2026"
       imageSrc="/images/explorations/the-file-that-outlived-the-regime.webp"
       imageAlt="The File That Outlived the Regime illustration"
       readTime="13 min"
       wordCount={2996}
-      prevSlug="the-worlds-greatest-collision"
-      prevTitle="The Columbian Exchange: The Meeting (Part I of II)"
-    nextSlug="the-middle-passage"
-    nextTitle="The Middle Passage: The Crossing (Part I of II)"
-    nextSubtitle="The triangular trade, the conditions aboard, and resistance at sea"
-    nextCategory="Essay"
-    nextCategoryColor="indigo"
-    nextImage="/images/explorations/the-middle-passage.webp"
-    nextReadTime="15 min"
+      prevSlug="the-judgment-of-solomon-problem"
+      prevTitle="The Judgment of Solomon Problem"
     >
       <h2>The Weight of Paper</h2>
 

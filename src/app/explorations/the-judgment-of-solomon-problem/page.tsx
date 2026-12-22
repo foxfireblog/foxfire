@@ -35,6 +35,13 @@ export default function TheJudgmentOfSolomonProblem() {
       wordCount={3001}
       prevSlug="the-lost-rivers-of-london"
       prevTitle="The Lost Rivers of London"
+      nextSlug="the-file-that-outlived-the-regime"
+      nextTitle="The File That Outlived the Regime"
+      nextSubtitle="What happens when a secret police archive survives its creators"
+      nextCategory="Essay"
+      nextCategoryColor="amber"
+      nextImage="/images/explorations/the-file-that-outlived-the-regime.webp"
+      nextReadTime="13 min"
     >
       <h2>The Sword That Reveals</h2>
 

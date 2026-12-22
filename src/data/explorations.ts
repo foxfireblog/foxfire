@@ -33,6 +33,18 @@ export function getExplorationsByCategory(categoryName: string): Exploration[] {
 
 export const explorations: Exploration[] = [
   {
+    slug: "the-file-that-outlived-the-regime",
+    title: "The File That Outlived the Regime",
+    subtitle: "What happens when a secret police archive survives its creators",
+    category: "Essay",
+    color: "amber",
+    readTime: "13 min",
+    image: "/images/explorations/the-file-that-outlived-the-regime.webp",
+    publishedAt: "12/22/2026 12:45 PM",
+    description:
+      "What happens when a secret police archive survives its creators",
+  },
+  {
     slug: "the-judgment-of-solomon-problem",
     title: "The Judgment of Solomon Problem",
     subtitle: "When wisdom requires a cruelty only the wise can afford",
