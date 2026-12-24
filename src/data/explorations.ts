@@ -33,6 +33,18 @@ export function getExplorationsByCategory(categoryName: string): Exploration[] {
 
 export const explorations: Exploration[] = [
   {
+    slug: "the-fire-that-made-the-amazon",
+    title: "The Fire That Made the Amazon",
+    subtitle: "The world's greatest wilderness is a garden someone planted",
+    category: "Natural History",
+    color: "emerald",
+    readTime: "13 min",
+    image: "/images/explorations/the-fire-that-made-the-amazon.webp",
+    publishedAt: "12/24/2026 07:00 AM",
+    description:
+      "The world's greatest wilderness is a garden someone planted",
+  },
+  {
     slug: "the-file-that-outlived-the-regime",
     title: "The File That Outlived the Regime",
     subtitle: "What happens when a secret police archive survives its creators",

@@ -28,20 +28,13 @@ export default function TheFireThatMadeTheAmazon() {
       subtitle="The world's greatest wilderness is a garden someone planted"
       category="Natural History"
       categoryColor="emerald"
-      date="July 15, 2026"
+      date="December 24, 2026"
       imageSrc="/images/explorations/the-fire-that-made-the-amazon.webp"
       imageAlt="The Fire That Made the Amazon illustration"
       readTime="13 min"
       wordCount={2985}
-      prevSlug="the-next-supercontinent"
-      prevTitle="The Next Supercontinent"
-    nextSlug="the-parliament-inside-you"
-    nextTitle="The Parliament Inside You"
-    nextSubtitle="On the 38 trillion citizens of the body politic &mdash; and what democracy looks like when you are the state"
-    nextCategory="Essay"
-    nextCategoryColor="teal"
-    nextImage="/images/explorations/the-parliament-inside-you.webp"
-    nextReadTime="12 min"
+      prevSlug="the-file-that-outlived-the-regime"
+      prevTitle="The File That Outlived the Regime"
     >
       <h2>The One-Eyed Friar and the Empty Jungle</h2>
 

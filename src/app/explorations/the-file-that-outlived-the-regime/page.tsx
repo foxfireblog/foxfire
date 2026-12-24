@@ -35,6 +35,13 @@ export default function TheFileThatOutlivedTheRegime() {
       wordCount={2996}
       prevSlug="the-judgment-of-solomon-problem"
       prevTitle="The Judgment of Solomon Problem"
+      nextSlug="the-fire-that-made-the-amazon"
+      nextTitle="The Fire That Made the Amazon"
+      nextSubtitle="The world's greatest wilderness is a garden someone planted"
+      nextCategory="Natural History"
+      nextCategoryColor="emerald"
+      nextImage="/images/explorations/the-fire-that-made-the-amazon.webp"
+      nextReadTime="13 min"
     >
       <h2>The Weight of Paper</h2>
 
