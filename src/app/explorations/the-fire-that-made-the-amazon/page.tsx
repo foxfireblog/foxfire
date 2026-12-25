@@ -35,6 +35,13 @@ export default function TheFireThatMadeTheAmazon() {
       wordCount={2985}
       prevSlug="the-file-that-outlived-the-regime"
       prevTitle="The File That Outlived the Regime"
+      nextSlug="the-fasting-girls"
+      nextTitle="The Fasting Girls"
+      nextSubtitle="Victorian saints, medical spectacles, and the girls who disappeared in plain sight"
+      nextCategory="Essay"
+      nextCategoryColor="rose"
+      nextImage="/images/explorations/the-fasting-girls.webp"
+      nextReadTime="13 min"
     >
       <h2>The One-Eyed Friar and the Empty Jungle</h2>
 

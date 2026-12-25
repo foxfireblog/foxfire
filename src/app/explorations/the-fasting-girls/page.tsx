@@ -28,20 +28,13 @@ export default function TheFastingGirls() {
       subtitle="Victorian saints, medical spectacles, and the girls who disappeared in plain sight"
       category="Essay"
       categoryColor="rose"
-      date="June 23, 2026"
+      date="December 25, 2026"
       imageSrc="/images/explorations/the-fasting-girls.webp"
       imageAlt="The Fasting Girls illustration"
       readTime="13 min"
       wordCount={2999}
-      prevSlug="the-museum-of-failure"
-      prevTitle="The Museum of Failure"
-    nextSlug="the-death-cast"
-    nextTitle="The Death Cast"
-    nextSubtitle="On pressing your face into plaster and calling it memory"
-    nextCategory="Essay"
-    nextCategoryColor="violet"
-    nextImage="/images/explorations/the-death-cast.webp"
-    nextReadTime="12 min"
+      prevSlug="the-fire-that-made-the-amazon"
+      prevTitle="The Fire That Made the Amazon"
     >
 
       The Fasting Girls

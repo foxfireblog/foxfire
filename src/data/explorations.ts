@@ -33,6 +33,18 @@ export function getExplorationsByCategory(categoryName: string): Exploration[] {
 
 export const explorations: Exploration[] = [
   {
+    slug: "the-fasting-girls",
+    title: "The Fasting Girls",
+    subtitle: "Victorian saints, medical spectacles, and the girls who disappeared in plain sight",
+    category: "Essay",
+    color: "rose",
+    readTime: "13 min",
+    image: "/images/explorations/the-fasting-girls.webp",
+    publishedAt: "12/25/2026 06:37 PM",
+    description:
+      "Victorian saints, medical spectacles, and the girls who disappeared in plain sight",
+  },
+  {
     slug: "the-fire-that-made-the-amazon",
     title: "The Fire That Made the Amazon",
     subtitle: "The world's greatest wilderness is a garden someone planted",
